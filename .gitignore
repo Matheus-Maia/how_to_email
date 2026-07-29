@@ -1,0 +1,11 @@
+# Kiro IDE
+.kiro/
+
+# Claude
+.claude/
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db

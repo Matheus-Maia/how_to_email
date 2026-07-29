@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta name="description"
+        content="Guia amigável para configurar e-mail profissional com seu domínio usando o Zoho Mail. Simples, barato e sem complicação.">
+    <title>How to Email — E-mail Profissional com Seu Domínio</title>
+
+    <!-- Open Graph / Social sharing -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="How to Email — E-mail Profissional com Seu Domínio">
+    <meta property="og:description"
+        content="Configure um e-mail como voce@suaempresa.com.br por menos de R$100/ano. Guia passo a passo usando o Zoho Mail.">
+    <meta property="og:url" content="https://matheus-maia.github.io/how_to_email/">
+    <meta property="og:image" content="https://matheus-maia.github.io/how_to_email/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="How to Email — E-mail Profissional com Seu Domínio">
+    <meta name="twitter:description"
+        content="Configure um e-mail como voce@suaempresa.com.br por menos de R$100/ano. Guia passo a passo usando o Zoho Mail.">
+    <link rel="icon"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231A365D'/%3E%3Cpath d='M5 10h22v14H5z' fill='none' stroke='%23fff' stroke-width='2' rx='2'/%3E%3Cpath d='M5 10l11 9 11-9' fill='none' stroke='%23fff' stroke-width='2'/%3E%3C/svg%3E">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Manrope:wght@600;700&display=swap"
+        rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "error": "#ba1a1a",
+                        "on-secondary-container": "#fffbff",
+                        "on-primary-fixed-variant": "#2d476f",
+                        "on-error": "#ffffff",
+                        "primary-fixed-dim": "#adc7f7",
+                        "on-secondary": "#ffffff",
+                        "outline-variant": "#c4c6cf",
+                        "on-error-container": "#93000a",
+                        "on-background": "#1a1c1e",
+                        "surface-dim": "#dad9dd",
+                        "surface-container-highest": "#e3e2e6",
+                        "surface-bright": "#faf9fd",
+                        "on-secondary-fixed": "#07006c",
+                        "on-tertiary-fixed-variant": "#633f0f",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#adc7f7",
+                        "tertiary-fixed": "#ffddba",
+                        "surface-container-high": "#e9e7eb",
+                        "primary": "#002045",
+                        "inverse-on-surface": "#f1f0f4",
+                        "surface-tint": "#455f88",
+                        "background": "#faf9fd",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed-dim": "#c0c1ff",
+                        "on-primary-fixed": "#001b3c",
+                        "surface-container": "#efedf1",
+                        "outline": "#74777f",
+                        "on-tertiary-fixed": "#2b1700",
+                        "on-secondary-fixed-variant": "#2f2ebe",
+                        "on-surface-variant": "#43474e",
+                        "on-primary-container": "#86a0cd",
+                        "surface-container-low": "#f4f3f7",
+                        "on-surface": "#1a1c1e",
+                        "primary-fixed": "#d6e3ff",
+                        "primary-container": "#1a365d",
+                        "secondary": "#4648d4",
+                        "surface-variant": "#e3e2e6",
+                        "secondary-fixed": "#e1e0ff",
+                        "secondary-container": "#6063ee",
+                        "surface": "#faf9fd",
+                        "tertiary-fixed-dim": "#f2bc82",
+                        "tertiary": "#321b00",
+                        "on-tertiary-container": "#c6955e",
+                        "inverse-surface": "#2f3033",
+                        "surface-container-lowest": "#ffffff",
+                        "error-container": "#ffdad6",
+                        "tertiary-container": "#4f2e00"
+                    },
+                    "borderRadius": { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                    "spacing": {
+                        "gutter": "24px", "section-gap": "80px", "container-max": "1200px",
+                        "margin-page": "48px", "stack-md": "16px", "stack-sm": "8px", "stack-lg": "24px"
+                    },
+                    "fontFamily": {
+                        "label-sm": ["Inter"], "body-md": ["Inter"], "body-lg": ["Inter"],
+                        "h2": ["Manrope"], "h1-desktop": ["Manrope"], "h1-mobile": ["Manrope"], "h3": ["Manrope"]
+                    },
+                    "fontSize": {
+                        "label-sm": ["14px", { "lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "h2": ["28px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "h1-desktop": ["42px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "h1-mobile": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+                        "h3": ["20px", { "lineHeight": "1.4", "letterSpacing": "0", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* ── Base responsiva ───────────────────────────────────────────── */
+        /* Sem isso o .orb-bg (600px) estoura o viewport e empurra o nav
+           fixo para fora da tela no mobile. */
+        html {
+            overflow-x: hidden;
+        }
+
+        /* Nada de palavra longa (e-mail, URL, domínio) vazando do card.
+           Só `overflow-wrap`: ele quebra a palavra apenas quando ela não cabe
+           na linha. `word-break: break-word` quebra qualquer palavra e deixa o
+           texto estilhaçado ("profission/al") — não usar. */
+        h1, h2, h3, h4, p, li, td, th, span, a, strong, em {
+            overflow-wrap: break-word;
+        }
+
+        /* Camada decorativa: recortada, nunca gera scroll lateral */
+        .orb-layer {
+            position: fixed;
+            inset: 0;
+            overflow: hidden;
+            z-index: -1;
+            pointer-events: none;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(229, 231, 235, 0.4);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.04);
+            border-radius: 24px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* Hover só onde existe mouse — no touch o card ficava "grudado" elevado */
+        @media (hover: hover) and (pointer: fine) {
+            .glass-card:hover {
+                transform: translateY(-4px);
+                box-shadow: 0 12px 40px rgba(0, 0, 0, 0.08);
+            }
+        }
+
+        [data-animate] {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: opacity 500ms ease-out, transform 500ms ease-out;
+        }
+
+        [data-animate].is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .orb-bg {
+            position: absolute;
+            width: min(600px, 140vw);
+            height: min(600px, 140vw);
+            background: radial-gradient(circle, rgba(70, 72, 212, 0.15) 0%, rgba(250, 249, 253, 0) 70%);
+            border-radius: 50%;
+            top: -200px;
+            right: -200px;
+            z-index: -1;
+            pointer-events: none;
+            animation: orbFloat 15s ease-in-out infinite alternate;
+        }
+
+        @keyframes orbFloat {
+            0% {
+                transform: translate(0, 0) scale(1);
+            }
+
+            100% {
+                transform: translate(-50px, 50px) scale(1.1);
+            }
+        }
+
+        .orb-gradient {
+            background: linear-gradient(135deg, #4648d4, #ff8a65, #ffd54f);
+            background-size: 200% 200%;
+            animation: orbFlow 5s ease infinite;
+        }
+
+        @keyframes orbFlow {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        @keyframes footerGlowAnim {
+            0% {
+                box-shadow: 0 -10px 40px -10px rgba(70, 72, 212, 0.05);
+            }
+
+            50% {
+                box-shadow: 0 -15px 50px -5px rgba(70, 72, 212, 0.15);
+            }
+
+            100% {
+                box-shadow: 0 -10px 40px -10px rgba(70, 72, 212, 0.05);
+            }
+        }
+
+        .footer-glow {
+            animation: footerGlowAnim 4s ease-in-out infinite;
+            background-color: rgba(26, 28, 30, 0.02);
+        }
+
+        /* Fix 1: Nav scroll behavior */
+        .nav-scrolled {
+            background-color: rgba(250, 249, 253, 0.92) !important;
+            backdrop-filter: blur(12px);
+            box-shadow: 0 1px 0 rgba(0, 0, 0, 0.06);
+        }
+
+        /* Fix 2: Nav active section indicator */
+        .nav-link-active {
+            color: #002045 !important;
+            font-weight: 700;
+        }
+
+        /* Fix 5: Table scroll hint on mobile */
+        .table-scroll-wrap {
+            position: relative;
+        }
+
+        .table-scroll-wrap::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 48px;
+            height: 100%;
+            background: linear-gradient(to right, transparent, rgba(255, 255, 255, 0.9));
+            pointer-events: none;
+            border-radius: 0 1rem 1rem 0;
+            transition: opacity 0.3s;
+        }
+
+        .table-scroll-wrap.scrolled-end::after {
+            opacity: 0;
+        }
+
+        /* ── Ressalvas de preço ────────────────────────────────────────── */
+        .ressalva {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.5rem;
+            font-size: 12px;
+            line-height: 1.5;
+        }
+
+        .ressalva .material-symbols-outlined {
+            font-size: 16px;
+            line-height: 1.4;
+            flex-shrink: 0;
+        }
+
+        /* ── Menu mobile ───────────────────────────────────────────────── */
+        /* `flex-col` sozinho não faz nada: ao remover `hidden` o container
+           voltava a display:block e os links ficavam lado a lado numa linha. */
+        #mobile-menu:not(.hidden) {
+            display: flex;
+        }
+
+        #mobile-menu {
+            max-height: calc(100vh - 5rem);
+            overflow-y: auto;
+            overscroll-behavior: contain;
+        }
+
+        @media (min-width: 768px) {
+            #mobile-menu {
+                display: none !important;
+            }
+        }
+
+        /* ── Respiro vertical no mobile ────────────────────────────────── */
+        @media (max-width: 767px) {
+            .mb-section-gap {
+                margin-bottom: 56px;
+            }
+
+            .pb-section-gap {
+                padding-bottom: 56px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            .orb-bg,
+            .orb-gradient,
+            .footer-glow,
+            [data-animate] {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+    </style>
+    <noscript>
+        <style>
+            [data-animate] {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+        </style>
+    </noscript>
+</head>
+
+<body class="bg-surface text-on-surface font-body-md antialiased relative overflow-x-hidden">
+    <div class="orb-layer" aria-hidden="true">
+        <div class="orb-bg"></div>
+    </div>
+
+    <!-- Header / Nav -->
+    <header>
+        <nav class="fixed top-0 w-full z-50 transition-all duration-300 ease-in-out bg-transparent" id="main-nav"
+            aria-label="Navegação principal">
+            <div class="flex justify-between items-center gap-3 h-20 md:h-24 px-[20px] max-w-container-max mx-auto">
+                <a href="index.html" class="font-h3 text-h3 font-bold text-primary tracking-tight">How to Email</a>
+                <div class="hidden md:flex space-x-8">
+                    <a class="nav-link text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm duration-300 uppercase"
+                        href="#por-que-email" data-section="por-que-email">Por que ter?</a>
+                    <a class="nav-link text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm duration-300 uppercase"
+                        href="#por-que-zoho" data-section="por-que-zoho">Por que Zoho?</a>
+                    <a class="nav-link text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm duration-300 uppercase"
+                        href="#passos" data-section="passos">Como fazer</a>
+                </div>
+                <a href="#passos"
+                    class="hidden md:inline-block bg-primary text-on-primary px-6 py-3 rounded-full font-label-sm text-label-sm hover:bg-primary-container hover:text-on-primary-container transition-all duration-300 shadow-sm hover:shadow-md">
+                    Ver como fazer
+                </a>
+                <button type="button" id="mobile-menu-btn" class="md:hidden flex items-center justify-center w-11 h-11 -mr-2 shrink-0 rounded-full text-primary hover:bg-primary/5 active:bg-primary/10 transition-colors"
+                    aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-menu">
+                    <span class="material-symbols-outlined" id="mobile-menu-icon" aria-hidden="true">menu</span>
+                </button>
+            </div>
+            <div id="mobile-menu"
+                class="hidden md:!hidden flex-col gap-1 px-[20px] pb-5 pt-1 bg-surface/95 backdrop-blur-md border-t border-outline-variant/10 shadow-lg">
+                <a class="nav-link block w-full text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm uppercase py-4 border-b border-outline-variant/10"
+                    href="#por-que-email" data-section="por-que-email">Por que ter?</a>
+                <a class="nav-link block w-full text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm uppercase py-4 border-b border-outline-variant/10"
+                    href="#por-que-zoho" data-section="por-que-zoho">Por que Zoho?</a>
+                <a class="nav-link block w-full text-on-surface-variant hover:text-primary transition-colors font-label-sm text-label-sm uppercase py-4 border-b border-outline-variant/10"
+                    href="#passos" data-section="passos">Como fazer</a>
+                <a href="#passos"
+                    class="mt-3 block w-full text-center bg-primary text-on-primary px-6 py-4 rounded-full font-label-sm text-label-sm uppercase tracking-wider shadow-sm">
+                    Ver como fazer
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-container-max mx-auto pt-28 md:pt-40 pb-section-gap px-5 md:px-[20px]">
+
+        <!-- Hero Section -->
+        <section class="mb-section-gap text-center md:text-left flex flex-col md:flex-row gap-10 md:gap-12 items-center"
+            aria-labelledby="hero-heading" data-animate>
+            <div class="flex-1 w-full min-w-0">
+                <h1 id="hero-heading"
+                    class="font-h1-mobile text-[28px] sm:text-h1-mobile md:font-h1-desktop md:text-h1-desktop text-primary mb-6 leading-tight text-balance">
+                    Seu E-mail com o<br><span class="text-surface-tint">Nome da Sua Empresa</span>
+                </h1>
+                <p class="font-body-lg text-base sm:text-body-lg text-on-surface-variant max-w-2xl mb-8">
+                    Ter um endereço como <strong>voce@suaempresa.com.br</strong> passa muito mais confiança do que usar
+                    Gmail ou Hotmail. E configurar é mais simples do que parece — esse guia te mostra tudo.
+                </p>
+                <a href="#passos"
+                    class="block sm:inline-block w-full sm:w-auto text-center bg-primary text-on-primary px-8 py-4 rounded-full font-label-sm text-label-sm uppercase tracking-wider hover:bg-secondary hover:text-on-secondary transition-all duration-300 shadow-xl hover:-translate-y-1">
+                    Ver como fazer
+                </a>
+            </div>
+            <div class="flex-1 w-full min-w-0 relative">
+                <div
+                    class="absolute inset-0 bg-primary/5 rounded-3xl transform rotate-3 scale-105 -z-10 transition-transform duration-500 hover:rotate-6">
+                </div>
+                <div class="w-full h-56 sm:h-72 md:h-80 rounded-3xl overflow-hidden shadow-2xl border border-outline-variant/20 relative z-10"
+                    style="background:linear-gradient(135deg,#1A365D,#4648d4)">
+                    <canvas id="hero-shader" style="display:block;width:100%;height:100%" aria-hidden="true"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- Por que E-mail Profissional? -->
+        <section class="mb-section-gap" id="por-que-email" aria-labelledby="why-email-heading" data-animate>
+            <h2 id="why-email-heading" class="font-h2 text-h2 text-primary mb-12 text-center md:text-left">Por que ter
+                um e-mail com seu domínio?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="glass-card p-6 md:p-8 border-t-4 border-t-outline/30">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-outline/10 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-outline">mail</span>
+                        </div>
+                        <h3 class="font-h3 text-h3 text-on-surface-variant">Usando Gmail ou Hotmail</h3>
+                    </div>
+                    <ul class="space-y-3 text-on-surface-variant font-body-md text-body-md">
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-outline text-lg leading-6 shrink-0"
+                                aria-hidden="true">remove</span>
+                            <span class="min-w-0">Ao enviar uma proposta comercial, o cliente vê
+                                <em class="not-italic font-semibold text-on-surface text-[0.95em]">meunegocio@gmail.com</em> — parece
+                                informal</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-outline text-lg leading-6 shrink-0"
+                                aria-hidden="true">remove</span>
+                            <span class="min-w-0">Na assinatura do e-mail, fica difícil transmitir identidade de
+                                marca</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-outline text-lg leading-6 shrink-0"
+                                aria-hidden="true">remove</span>
+                            <span class="min-w-0">Clientes novos podem duvidar da seriedade do negócio antes mesmo de
+                                responder</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="glass-card p-6 md:p-8 border-t-4 border-t-secondary">
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-full bg-secondary/10 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-secondary">verified</span>
+                        </div>
+                        <h3 class="font-h3 text-h3 text-primary">Com seu domínio próprio</h3>
+                    </div>
+                    <ul class="space-y-3 text-on-surface-variant font-body-md text-body-md">
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-secondary text-lg leading-6 shrink-0"
+                                aria-hidden="true">check_circle</span>
+                            <span class="min-w-0">A proposta chega como
+                                <em class="not-italic font-semibold text-primary text-[0.95em]">contato@suaempresa.com.br</em> —
+                                muito mais profissional</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-secondary text-lg leading-6 shrink-0"
+                                aria-hidden="true">check_circle</span>
+                            <span class="min-w-0">Sua assinatura reforça a marca a cada mensagem enviada</span>
+                        </li>
+                        <li class="flex items-start gap-2">
+                            <span class="material-symbols-outlined text-secondary text-lg leading-6 shrink-0"
+                                aria-hidden="true">check_circle</span>
+                            <span class="min-w-0">Passa confiança desde o primeiro contato — antes mesmo de abrirem o
+                                e-mail</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Por que Zoho Mail? -->
+        <section class="mb-section-gap" id="por-que-zoho" aria-labelledby="why-zoho-heading" data-animate>
+            <div class="text-center mb-12">
+                <span
+                    class="inline-block py-1 px-3 rounded-full bg-secondary/10 text-secondary font-label-sm text-label-sm uppercase tracking-widest mb-4">Recomendação</span>
+                <h2 id="why-zoho-heading" class="font-h2 text-h2 text-primary mb-4">Por que o Zoho Mail?</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-4">
+                    Testei algumas opções e o Zoho foi a que fez mais sentido pra quem está começando — sem pagar caro e
+                    sem abrir mão de qualidade.
+                </p>
+                <div
+                    class="inline-flex items-start gap-3 bg-surface-container-low border border-outline-variant/20 rounded-2xl px-5 py-4 max-w-2xl mx-auto text-left">
+                    <span class="material-symbols-outlined text-surface-tint mt-0.5 flex-shrink-0">info</span>
+                    <p class="font-body-md text-body-md text-on-surface-variant text-sm">
+                        <strong class="text-primary">Precisa de muitas contas?</strong> Para um volume maior, como 20 a
+                        30 e-mails diferentes no mesmo domínio, existem alternativas (como hospedagens com e-mail
+                        ilimitado por assinatura fixa) que podem sair mais em conta. O Zoho brilha mesmo pra quem
+                        precisa de uma quantidade menor — até uns 5 ou 6 usuários a relação custo-qualidade é imbatível.
+                    </p>
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-10">
+                <div class="glass-card p-6 md:p-8 flex flex-col gap-4" data-animate>
+                    <span class="material-symbols-outlined text-3xl text-secondary">savings</span>
+                    <h3 class="font-h3 text-h3 text-primary">Custo muito menor</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Google Workspace e Microsoft 365 cobram
+                        entre R$28 e R$50 por usuário/mês. O Zoho Mail Lite sai por <strong>R$5 por usuário/mês</strong>
+                        (faturado anualmente) — pra maioria dos pequenos negócios, isso faz toda a diferença.</p>
+                    <p class="ressalva text-on-surface-variant/80">
+                        <span class="material-symbols-outlined" aria-hidden="true">info</span>
+                        <span>R$5 é o preço do plano anual, pago de uma vez. No mensal são R$6,25 por usuário. Como
+                            todo provedor, o Zoho pode reajustar — o valor travado é o do ciclo que você
+                            contratou.</span>
+                    </p>
+                </div>
+                <div class="glass-card p-6 md:p-8 flex flex-col gap-4" data-animate>
+                    <span class="material-symbols-outlined text-3xl text-secondary">verified_user</span>
+                    <h3 class="font-h3 text-h3 text-primary">Plataforma sólida e confiável</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">O Zoho existe desde 1996 e atende
+                        milhões de empresas no mundo. Não é uma startup que pode fechar amanhã — infraestrutura robusta,
+                        sem anúncios na caixa de entrada e com suporte real.</p>
+                </div>
+                <div class="glass-card p-6 md:p-8 flex flex-col gap-4" data-animate>
+                    <span class="material-symbols-outlined text-3xl text-secondary">smartphone</span>
+                    <h3 class="font-h3 text-h3 text-primary">App + acesso web</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">Tem aplicativo para iOS e Android,
+                        limpo e fácil de usar. E também tem webmail — você acessa pelo navegador de qualquer computador,
+                        sem precisar instalar nada.</p>
+                </div>
+                <div class="glass-card p-6 md:p-8 flex flex-col gap-4" data-animate>
+                    <span class="material-symbols-outlined text-3xl text-secondary">mail_lock</span>
+                    <h3 class="font-h3 text-h3 text-primary">5 GB por usuário</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">O plano Lite vem com 5 GB por caixa de
+                        entrada — dificilmente você vai esbarrar nesse limite só com e-mails. Qualquer coisa, é só
+                        limpar as mensagens antigas e fica espaço de sobra.</p>
+                </div>
+            </div>
+            <div class="text-center">
+                <a href="https://www.zoho.com/pt-br/mail/zohomail-pricing.html?src=mpd-menu" target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-flex items-center gap-2 border-2 border-primary text-primary px-8 py-3 rounded-full font-label-sm text-label-sm uppercase tracking-wider hover:bg-primary hover:text-on-primary transition-all duration-300"
+                    aria-label="Ver planos e preços do Zoho Mail (abre em nova aba)">
+                    Ver planos e preços do Zoho Mail
+                    <span class="material-symbols-outlined text-lg">open_in_new</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Comparativo de Mercado -->
+        <section class="mb-section-gap" id="comparativo" aria-labelledby="comparativo-heading" data-animate>
+            <h2 id="comparativo-heading" class="font-h2 text-h2 text-primary mb-12 text-center md:text-left">Comparativo
+                de Mercado</h2>
+            <div id="table-scroll-wrap"
+                class="table-scroll-wrap overflow-x-auto bg-surface-container-lowest rounded-2xl shadow-sm border border-outline-variant/20">
+                <table class="w-full min-w-[40rem] text-left border-collapse">
+                    <thead>
+                        <tr class="bg-surface-container-low text-on-surface border-b border-outline-variant/20">
+                            <th class="px-4 py-4 md:p-6 font-label-sm text-label-sm uppercase tracking-wider whitespace-nowrap">Provedor</th>
+                            <th class="px-4 py-4 md:p-6 font-label-sm text-label-sm uppercase tracking-wider whitespace-nowrap">Custo Mensal (aprox.)
+                            </th>
+                            <th class="px-4 py-4 md:p-6 font-label-sm text-label-sm uppercase tracking-wider whitespace-nowrap">Espaço</th>
+                            <th class="px-4 py-4 md:p-6 font-label-sm text-label-sm uppercase tracking-wider whitespace-nowrap">Foco</th>
+                        </tr>
+                    </thead>
+                    <tbody class="font-body-md text-body-md text-on-surface-variant">
+                        <tr
+                            class="border-b border-outline-variant/10 hover:bg-surface-container-low/50 transition-colors">
+                            <td class="px-4 py-4 md:p-6"><span class="font-semibold text-primary">Google Workspace</span></td>
+                            <td class="px-4 py-4 md:p-6">R$ 35 – R$ 110 / usuário</td>
+                            <td class="px-4 py-4 md:p-6">30 GB+</td>
+                            <td class="px-4 py-4 md:p-6">Colaboração (Docs, Drive, Meet)</td>
+                        </tr>
+                        <tr
+                            class="border-b border-outline-variant/10 hover:bg-surface-container-low/50 transition-colors">
+                            <td class="px-4 py-4 md:p-6"><span class="font-semibold text-primary">Microsoft 365</span></td>
+                            <td class="px-4 py-4 md:p-6">R$ 40 – R$ 55 / usuário</td>
+                            <td class="px-4 py-4 md:p-6">50 GB+</td>
+                            <td class="px-4 py-4 md:p-6">Ecossistema Office (Excel, Teams)</td>
+                        </tr>
+                        <tr
+                            class="border-b border-outline-variant/10 bg-secondary/5 hover:bg-secondary/10 transition-colors">
+                            <td class="px-4 py-4 md:p-6 font-bold text-primary">
+                                Zoho Mail
+                                <span
+                                    class="ml-2 bg-secondary text-on-secondary text-[10px] uppercase font-bold px-2 py-1 rounded-full whitespace-nowrap">A
+                                    Escolha</span>
+                            </td>
+                            <td class="px-4 py-4 md:p-6 text-primary font-semibold">R$ 5,00 / usuário<span
+                                    class="block font-normal text-xs opacity-70 mt-1">faturado anualmente; no mensal
+                                    sai R$ 6,25</span></td>
+                            <td class="px-4 py-4 md:p-6 text-primary">5 GB (expansível)</td>
+                            <td class="px-4 py-4 md:p-6 text-primary">Excelente custo-benefício</td>
+                        </tr>
+                        <tr
+                            class="border-b border-outline-variant/10 hover:bg-surface-container-low/50 transition-colors">
+                            <td class="px-4 py-4 md:p-6"><span class="font-semibold text-primary">Hostinger</span></td>
+                            <td class="px-4 py-4 md:p-6">R$ 5 – R$ 15 (pacotes)</td>
+                            <td class="px-4 py-4 md:p-6">Variável</td>
+                            <td class="px-4 py-4 md:p-6">Hospedagem com e-mail incluso</td>
+                        </tr>
+                        <tr class="hover:bg-surface-container-low/50 transition-colors">
+                            <td class="px-4 py-4 md:p-6"><span class="font-semibold text-primary">HostGator</span></td>
+                            <td class="px-4 py-4 md:p-6">R$ 10 – R$ 20</td>
+                            <td class="px-4 py-4 md:p-6">Variável</td>
+                            <td class="px-4 py-4 md:p-6">Hospedagem tradicional</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="mt-4 space-y-2 text-on-surface-variant/80">
+                <p class="ressalva">
+                    <span class="material-symbols-outlined" aria-hidden="true">info</span>
+                    <span>Valores de referência de <strong class="font-semibold">julho de 2026</strong>, em reais e sem
+                        impostos. Preço de provedor muda direto — confirme no site oficial antes de fechar.</span>
+                </p>
+                <p class="ressalva">
+                    <span class="material-symbols-outlined" aria-hidden="true">sell</span>
+                    <span>Quase todos são <strong class="font-semibold">preços de entrada</strong>: valem para o
+                        primeiro contrato (geralmente anual ou plurianual) e sobem na renovação. Hospedagem
+                        compartilhada é onde a diferença é maior — não é raro dobrar.</span>
+                </p>
+                <p class="ressalva">
+                    <span class="material-symbols-outlined" aria-hidden="true">calculate</span>
+                    <span>Os quatro primeiros cobram <strong class="font-semibold">por usuário</strong>; a hospedagem
+                        cobra um valor fixo pelo plano. Multiplique pelo seu número de caixas antes de comparar.</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- Simulador de Custos -->
+        <section class="mb-section-gap" id="simulador" aria-labelledby="simulador-heading" data-animate>
+            <div class="max-w-3xl mx-auto">
+                <div class="glass-card p-5 sm:p-8 md:p-12 border-t-4 border-t-primary">
+                    <div class="text-center mb-10">
+                        <h2 id="simulador-heading" class="font-h2 text-h2 text-primary mb-4">Simulador de Investimento
+                        </h2>
+                        <p class="font-body-md text-on-surface-variant">
+                            Os custos são por empresa/domínio. Para cada novo negócio, você vai precisar de um domínio
+                            novo e uma organização nova no Zoho.
+                        </p>
+                    </div>
+                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center">
+                        <div class="space-y-6 md:space-y-8 min-w-0">
+                            <div>
+                                <label for="user-slider"
+                                    class="block font-label-sm text-label-sm text-surface-tint uppercase mb-4 tracking-wider">Quantos
+                                    usuários?</label>
+                                <div class="flex items-center gap-4">
+                                    <input
+                                        class="w-full min-w-0 h-2 bg-surface-container-high rounded-lg appearance-none cursor-pointer accent-primary"
+                                        id="user-slider" max="20" min="1" oninput="updateSimulator()" type="range"
+                                        value="1">
+                                    <span class="font-h3 text-h3 text-primary w-12 shrink-0 text-center"
+                                        id="user-count">1</span>
+                                </div>
+                            </div>
+                            <div class="p-4 bg-surface-container-low rounded-xl border border-outline-variant/10 min-w-0">
+                                <p class="font-label-sm text-label-sm text-surface-tint uppercase mb-2">Exemplo de
+                                    e-mail</p>
+                                <p class="font-body-md text-sm sm:text-base text-primary font-semibold">contato@<span
+                                        class="text-secondary">suaempresa</span>.com.br</p>
+                            </div>
+                        </div>
+                        <div class="bg-primary text-on-primary p-5 sm:p-8 rounded-2xl shadow-xl min-w-0">
+                            <p class="font-label-sm text-label-sm text-on-primary/60 uppercase mb-2 tracking-widest">
+                                Total Estimado (Anual)</p>
+                            <p class="text-[11px] leading-snug text-on-primary/50 mb-5">Todos os valores abaixo já
+                                incluem o domínio .com.br (R$ 40/ano).</p>
+                            <div class="space-y-4">
+                                <div class="flex justify-between items-baseline gap-3 text-sm">
+                                    <span class="min-w-0">Domínio (.com.br)</span>
+                                    <span class="shrink-0 tabular-nums whitespace-nowrap">R$ 40,00</span>
+                                </div>
+                                <div class="flex justify-between items-baseline gap-3 text-sm">
+                                    <span class="min-w-0">Zoho Mail (<span id="calc-users">1</span> <span
+                                            id="calc-users-label">usuário</span>)</span>
+                                    <span id="calc-zoho"
+                                        class="shrink-0 tabular-nums whitespace-nowrap">R$ 60,00</span>
+                                </div>
+                                <div class="pt-4 border-t border-white/10 flex flex-wrap justify-between items-end gap-2">
+                                    <span class="font-bold">Total</span>
+                                    <div class="text-right ml-auto">
+                                        <p class="text-2xl sm:text-3xl font-bold tabular-nums whitespace-nowrap"
+                                            id="calc-total">R$ 100,00</p>
+                                        <p class="text-[10px] opacity-60">Pagamento anual</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mt-6 pt-6 border-t border-white/10">
+                                <p class="font-label-sm text-label-sm text-on-primary/60 uppercase mb-4 tracking-widest">
+                                    Comparado com outras opções</p>
+                                <div class="space-y-3 text-sm">
+                                    <div class="flex justify-between items-baseline gap-3 opacity-80">
+                                        <span class="min-w-0">Google Workspace</span>
+                                        <span id="calc-google"
+                                            class="shrink-0 tabular-nums whitespace-nowrap">R$ 544,00</span>
+                                    </div>
+                                    <div class="flex justify-between items-baseline gap-3 opacity-80">
+                                        <span class="min-w-0">Microsoft 365</span>
+                                        <span id="calc-ms"
+                                            class="shrink-0 tabular-nums whitespace-nowrap">R$ 520,00</span>
+                                    </div>
+                                    <div class="flex justify-between items-baseline gap-3 opacity-80">
+                                        <span class="min-w-0">Hospedagem c/ e-mail ilimitado<span
+                                                class="block text-[11px] opacity-70">plano fixo, não cobra por
+                                                usuário</span></span>
+                                        <span id="calc-hosting"
+                                            class="shrink-0 tabular-nums whitespace-nowrap">R$ 220,00</span>
+                                    </div>
+                                </div>
+                                <p class="ressalva mt-5 pt-4 border-t border-white/10 text-on-primary/60">
+                                    <span class="material-symbols-outlined" aria-hidden="true">info</span>
+                                    <span>O valor da hospedagem usa o plano mais barato (~R$15/mês), que é
+                                        <strong class="font-semibold text-on-primary/80">preço promocional de
+                                            contratação de 2 a 4 anos</strong>. Na renovação costuma dobrar ou
+                                        triplicar. Google e Microsoft também têm preço de entrada e reajustam depois —
+                                        compare sempre o valor de renovação, não o da primeira compra.</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <p id="simulador-note" class="hidden mt-8 text-sm text-secondary bg-secondary/10 border border-secondary/20 rounded-xl px-5 py-4">
+                        <span class="material-symbols-outlined align-middle text-base mr-1">info</span>
+                        A partir desse número de usuários, uma hospedagem com e-mail ilimitado (preço fixo, não por
+                        usuário) tende a sair mais em conta que o Zoho — a troca é armazenamento menor por caixa e
+                        suporte mais limitado. <a href="#alternativas-volume" class="underline font-semibold hover:opacity-80">Veja as opções abaixo ↓</a>
+                    </p>
+                </div>
+            </div>
+            <script>
+                function updateSimulator() {
+                    const users = Number(document.getElementById('user-slider').value);
+                    const domain = 40;
+                    const zohoPrice = users * 5 * 12;
+                    const total = zohoPrice + domain;
+                    const googlePrice = users * 42 * 12;
+                    const msPrice = users * 40 * 12;
+                    // Plano de hospedagem mais barato com e-mail ilimitado: ~R$15/mês.
+                    // Bate com a faixa "R$15 a R$65/mês" citada mais abaixo na página.
+                    // É preço promocional de contratação longa — a renovação costuma subir.
+                    const hostingPrice = 15 * 12;
+
+                    // Separador de milhar — sem isso vira "R$ 10120,00" no mobile
+                    const brl = new Intl.NumberFormat('pt-BR', {
+                        style: 'currency', currency: 'BRL'
+                    });
+
+                    document.getElementById('user-count').innerText = users;
+                    document.getElementById('calc-users').innerText = users;
+                    document.getElementById('calc-users-label').innerText = users === 1 ? 'usuário' : 'usuários';
+                    document.getElementById('calc-zoho').innerText = brl.format(zohoPrice);
+                    document.getElementById('calc-total').innerText = brl.format(total);
+                    document.getElementById('calc-google').innerText = brl.format(googlePrice + domain);
+                    document.getElementById('calc-ms').innerText = brl.format(msPrice + domain);
+                    document.getElementById('calc-hosting').innerText = brl.format(hostingPrice + domain);
+
+                    document.getElementById('simulador-note').classList.toggle('hidden', users < 6);
+                }
+                updateSimulator();
+            </script>
+        </section>
+
+        <!-- Alternativas para grandes volumes -->
+        <section class="mb-section-gap" id="alternativas-volume" aria-labelledby="alternativas-heading" data-animate>
+            <div class="text-center mb-10">
+                <span
+                    class="inline-block py-1 px-3 rounded-full bg-secondary/10 text-secondary font-label-sm text-label-sm uppercase tracking-widest mb-4">Muitas
+                    contas de e-mail?</span>
+                <h2 id="alternativas-heading" class="font-h2 text-h2 text-primary mb-4">Quando vale a pena sair do
+                    modelo "por usuário"?</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    <strong class="text-primary">Sim, isso é real.</strong> Cobrança por usuário (Zoho, Google
+                    Workspace, Microsoft 365) é ótima pra times pequenos, mas vira bola de neve conforme o número de
+                    caixas cresce — porque o preço multiplica junto. Com 30 contas, o Zoho sai a R$150/mês e o Google
+                    Workspace passa de R$1.200/mês. Já quem cobra <strong class="text-primary">valor fixo</strong> pelo
+                    plano cobra o mesmo com 5 ou com 50 caixas. Se você só precisa de e-mail, sem pacote de escritório,
+                    a diferença fica grande.
+                </p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-start mb-10">
+                <div class="glass-card p-6 md:p-8 flex flex-col gap-4" data-animate>
+                    <span class="material-symbols-outlined text-3xl text-secondary">database</span>
+                    <h3 class="font-h3 text-h3 text-primary">MXRoute</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        Em vez de cobrar por pessoa, você paga por <strong>espaço de armazenamento</strong> — um plano
+                        de 10 GB já dá conta da empresa inteira. Sai por uns <strong>US$59/ano</strong> (algo como
+                        R$320 a R$350 na cotação atual), com contas e domínios ilimitados: você cria 30, 50, 100
+                        caixas e paga o mesmo no fim do ano. A entrega funciona bem, mas o webmail é mais simples e o
+                        suporte espera que você já manje um pouco de DNS.
+                    </p>
+                    <p class="ressalva text-on-surface-variant/80">
+                        <span class="material-symbols-outlined" aria-hidden="true">currency_exchange</span>
+                        <span>Cobrado <strong class="font-semibold">em dólar</strong> — o valor em reais oscila com o câmbio e ainda leva IOF do cartão internacional. O plano de 10&nbsp;GB é o total compartilhado entre todas as caixas, não por caixa.</span>
+                    </p>
+                </div>
+                <div class="glass-card p-6 md:p-8 flex flex-col gap-4" data-animate>
+                    <span class="material-symbols-outlined text-3xl text-secondary">language</span>
+                    <h3 class="font-h3 text-h3 text-primary">Hospedagem tradicional (cPanel, Hostinger)</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        Muito plano de hospedagem de site já vem com e-mail incluso, sem limite de contas (ou bem
+                        folgado). Você paga um valor fixo — de <strong>R$15 a R$65/mês</strong> — e cria
+                        <em>vendas@</em>, <em>financeiro@</em>, <em>joao@</em> sem pagar nada a mais por conta. O
+                        porém: é servidor compartilhado, então se algum vizinho ali começar a mandar spam, sua
+                        entrega pode sofrer junto.
+                    </p>
+                    <p class="ressalva text-on-surface-variant/80">
+                        <span class="material-symbols-outlined" aria-hidden="true">sell</span>
+                        <span>Esses <strong class="font-semibold">R$15/mês são preço promocional</strong> de contrato de 2 a 4 anos, pago adiantado. Na renovação costuma dobrar ou triplicar — some o custo do ciclo inteiro antes de decidir. "Ilimitado" também costuma ter teto de disco e limite de envios por hora no contrato.</span>
+                    </p>
+                </div>
+                <div class="glass-card p-6 md:p-8 flex flex-col gap-4" data-animate>
+                    <span class="material-symbols-outlined text-3xl text-secondary">groups</span>
+                    <h3 class="font-h3 text-h3 text-primary">Caixas compartilhadas no Microsoft 365</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        Se o volume de contas vem de setor — <em>atendimento@</em>, <em>suporte@</em>,
+                        <em>financeiro@</em> — o Microsoft 365 deixa criar caixas compartilhadas de graça. Você só
+                        paga a licença de gente de verdade (tipo 5 pessoas acessando 25 caixas de departamento) e
+                        ainda fica com a reputação e a robustez da Microsoft por trás.
+                    </p>
+                    <p class="ressalva text-on-surface-variant/80">
+                        <span class="material-symbols-outlined" aria-hidden="true">info</span>
+                        <span>Caixa compartilhada tem <strong class="font-semibold">limite de 50&nbsp;GB e não faz login próprio</strong>: só é acessível por quem já tem licença paga. Se alguém precisar entrar direto nela, vira usuário licenciado normal.</span>
+                    </p>
+                </div>
+                <div class="glass-card p-6 md:p-8 flex flex-col gap-4" data-animate>
+                    <span class="material-symbols-outlined text-3xl text-secondary">terminal</span>
+                    <h3 class="font-h3 text-h3 text-primary">Servidor próprio (Mailcow em VPS)</h3>
+                    <p class="font-body-md text-body-md text-on-surface-variant">
+                        Pra quem curte meter a mão: sobe seu próprio servidor de e-mail numa VPS (Hetzner,
+                        DigitalOcean) com Mailcow. Custa só o servidor — uns <strong>US$5 a US$10/mês</strong> — e
+                        você tem contas ilimitadas e controle total. Só que aí a manutenção é toda sua: IP reverso,
+                        DKIM, SPF, reputação do domínio — tudo isso vira responsabilidade sua pra não cair na caixa de
+                        spam de todo mundo.
+                    </p>
+                    <p class="ressalva text-on-surface-variant/80">
+                        <span class="material-symbols-outlined" aria-hidden="true">warning</span>
+                        <span><strong class="font-semibold">O custo real não é o do servidor, é o seu tempo.</strong> Conte com atualizações de segurança, backup, monitoramento e desbloqueio de IP em listas de spam. Vários provedores de VPS bloqueiam a porta 25 por padrão. Não recomendo para quem não quer administrar servidor.</span>
+                    </p>
+                </div>
+            </div>
+            <h3 class="font-h3 text-h3 text-primary mb-2 text-center md:text-left">Comparativo — as 7 opções no
+                mesmo cenário: 30 caixas de e-mail</h3>
+            <p class="font-body-md text-body-md text-on-surface-variant mb-5 text-center md:text-left max-w-3xl">
+                Todas as linhas custeiam <strong class="text-primary">exatamente 30 contas</strong>, para dar pra
+                comparar de verdade. Ordenado da mais barata para a mais cara. A coluna
+                <strong class="text-primary">por conta</strong> é o que mostra a diferença entre cobrar por usuário e
+                cobrar valor fixo.
+            </p>
+            <div class="table-scroll-wrap overflow-x-auto bg-surface-container-lowest rounded-2xl shadow-sm border border-outline-variant/20">
+                <table class="w-full min-w-[54rem] text-left border-collapse">
+                    <caption class="sr-only">Custo de 30 caixas de e-mail em sete opções, da mais barata para a mais
+                        cara</caption>
+                    <thead>
+                        <tr class="bg-surface-container-low text-on-surface border-b border-outline-variant/20">
+                            <th scope="col" class="px-4 py-4 md:px-6 md:py-5 font-label-sm text-label-sm uppercase tracking-wider align-bottom">Opção</th>
+                            <th scope="col" class="px-4 py-4 md:px-6 md:py-5 font-label-sm text-label-sm uppercase tracking-wider align-bottom whitespace-nowrap">Por mês<span
+                                    class="block font-normal normal-case tracking-normal text-xs opacity-70 mt-1">30
+                                    contas</span></th>
+                            <th scope="col" class="px-4 py-4 md:px-6 md:py-5 font-label-sm text-label-sm uppercase tracking-wider align-bottom whitespace-nowrap">Por ano<span
+                                    class="block font-normal normal-case tracking-normal text-xs opacity-70 mt-1">30
+                                    contas</span></th>
+                            <th scope="col" class="px-4 py-4 md:px-6 md:py-5 font-label-sm text-label-sm uppercase tracking-wider align-bottom whitespace-nowrap">Por conta<span
+                                    class="block font-normal normal-case tracking-normal text-xs opacity-70 mt-1">por
+                                    mês</span></th>
+                            <th scope="col" class="px-4 py-4 md:px-6 md:py-5 font-label-sm text-label-sm uppercase tracking-wider align-bottom">Faz sentido quando</th>
+                        </tr>
+                    </thead>
+                    <tbody class="font-body-md text-body-md text-on-surface-variant">
+                        <tr class="border-b border-outline-variant/10 hover:bg-surface-container-low/50 transition-colors">
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top">
+                                <span class="font-semibold text-primary block">Hospedagem cPanel / Hostinger</span>
+                                <span class="block text-xs opacity-70 mt-1">valor fixo do plano de site</span>
+                            </td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 15 – 65</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 180 – 780</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 0,50 – 2,17</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top min-w-[15rem]">Você já vai ter um site e quer caixas básicas no mesmo plano.</td>
+                        </tr>
+                        <tr class="border-b border-outline-variant/10 bg-secondary/5 hover:bg-secondary/10 transition-colors">
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top text-primary">
+                                <span class="font-bold text-primary block">MXRoute (plano 10 GB)</span>
+                                <span class="block text-xs opacity-70 mt-1">valor fixo, por armazenamento total</span>
+                            </td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top text-primary whitespace-nowrap tabular-nums font-semibold">~R$ 29</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top text-primary whitespace-nowrap tabular-nums">~R$ 348</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top text-primary whitespace-nowrap tabular-nums">~R$ 0,97</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top text-primary min-w-[15rem]">Muitas caixas, orçamento apertado e você não trava numa tela de DNS.</td>
+                        </tr>
+                        <tr class="border-b border-outline-variant/10 hover:bg-surface-container-low/50 transition-colors">
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top">
+                                <span class="font-semibold text-primary block">Mailcow em VPS</span>
+                                <span class="block text-xs opacity-70 mt-1">valor fixo do servidor</span>
+                            </td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 30 – 59</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 360 – 710</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 1,00 – 1,97</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top min-w-[15rem]">Você (ou alguém do time) administra servidor e quer controle total.</td>
+                        </tr>
+                        <tr class="border-b border-outline-variant/10 hover:bg-surface-container-low/50 transition-colors">
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top">
+                                <span class="font-semibold text-primary block">Zoho Mail Lite</span>
+                                <span class="block text-xs opacity-70 mt-1">por usuário</span>
+                            </td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 150</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 1.800</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 5,00</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top min-w-[15rem]">Até ~10 caixas é imbatível. <strong class="font-semibold">Com 30, já perde para as opções de valor fixo</strong> — mas você ganha suporte e painel bem melhores.</td>
+                        </tr>
+                        <tr class="border-b border-outline-variant/10 hover:bg-surface-container-low/50 transition-colors">
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top">
+                                <span class="font-semibold text-primary block">Microsoft 365 híbrido</span>
+                                <span class="block text-xs opacity-70 mt-1">5 licenças + 25 caixas compartilhadas</span>
+                            </td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 200</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 2.400</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 6,67</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top min-w-[15rem]">A maioria das caixas é de setor (<em>vendas@</em>, <em>suporte@</em>) e poucas pessoas acessam de fato.</td>
+                        </tr>
+                        <tr class="border-b border-outline-variant/10 hover:bg-surface-container-low/50 transition-colors">
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top">
+                                <span class="font-semibold text-primary block">Microsoft 365</span>
+                                <span class="block text-xs opacity-70 mt-1">30 licenças, por usuário</span>
+                            </td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 1.200</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 14.400</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 40,00</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top min-w-[15rem]">Todo mundo precisa mesmo do Office e do Teams — o e-mail é só parte do pacote.</td>
+                        </tr>
+                        <tr class="hover:bg-surface-container-low/50 transition-colors">
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top">
+                                <span class="font-semibold text-primary block">Google Workspace</span>
+                                <span class="block text-xs opacity-70 mt-1">30 licenças, por usuário</span>
+                            </td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 1.260</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 15.120</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top whitespace-nowrap tabular-nums">R$ 42,00</td>
+                            <td class="px-4 py-4 md:px-6 md:py-5 align-top min-w-[15rem]">Todo mundo precisa mesmo de Drive, Docs e Meet — o e-mail é só parte do pacote.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="mt-4 space-y-2 text-on-surface-variant/80">
+                <p class="ressalva">
+                    <span class="material-symbols-outlined" aria-hidden="true">function</span>
+                    <span><strong class="font-semibold">Como as contas foram feitas:</strong> Zoho R$5, Microsoft R$40
+                        e Google R$42 por usuário/mês, todos no plano anual, × 30 contas. Hospedagem, MXRoute e VPS são
+                        valor fixo do plano — não muda com o número de caixas. Dólar a R$5,90 (MXRoute US$59/ano; VPS
+                        US$5 a US$10/mês). O domínio (R$40/ano) fica de fora aqui porque é igual pra
+                        todos.</span>
+                </p>
+                <p class="ressalva">
+                    <span class="material-symbols-outlined" aria-hidden="true">sell</span>
+                    <span>MXRoute e hospedagem estão no <strong class="font-semibold">preço de entrada</strong> —
+                        ambos sobem na renovação, e o da hospedagem é o que mais sobe. Antes de decidir por causa
+                        da economia, faça a conta do 2º ciclo.</span>
+                </p>
+                <p class="ressalva">
+                    <span class="material-symbols-outlined" aria-hidden="true">groups</span>
+                    <span><strong class="font-semibold">30 caixas não é 30 pessoas.</strong> Boa parte costuma ser
+                        endereço de setor (<em>vendas@</em>, <em>financeiro@</em>) que ninguém acessa direto. Conte
+                        quantas pessoas realmente vão fazer login antes de escolher — é isso que decide entre o modelo
+                        híbrido e o "por usuário".</span>
+                </p>
+                <p class="ressalva">
+                    <span class="material-symbols-outlined" aria-hidden="true">balance</span>
+                    <span>Custo não é o único critério. As opções mais baratas entregam
+                        <strong class="font-semibold">menos espaço por caixa, suporte mais limitado e IP
+                            compartilhado</strong> — se a entrega dos seus e-mails é crítica pro negócio, isso pesa
+                        mais que a diferença de preço.</span>
+                </p>
+                <p class="ressalva">
+                    <span class="material-symbols-outlined" aria-hidden="true">swap_horiz</span>
+                    <span>Trocar de provedor depois dá trabalho: migrar caixas, refazer DNS e reconstruir reputação
+                        do domínio. Vale escolher pensando em onde você quer estar daqui a 2 anos, não só
+                        hoje.</span>
+                </p>
+            </div>
+        </section>
+
+        <!-- 4 Steps -->
+        <section class="mb-section-gap max-w-4xl mx-auto" id="passos" aria-labelledby="steps-heading" data-animate>
+            <div class="text-center mb-12">
+                <h2 id="steps-heading" class="font-h2 text-h2 text-primary mb-4">Como Configurar em 4 Passos</h2>
+                <p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Parece complicado, mas é bem tranquilo. Vou te mostrar cada etapa com calma.
+                </p>
+            </div>
+            <div
+                class="space-y-12 relative before:absolute before:inset-0 before:ml-6 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-outline-variant/30 before:to-transparent">
+
+                <!-- Step 1 -->
+                <article class="relative flex items-center justify-between md:justify-normal md:flex-row-reverse group"
+                    data-animate>
+                    <span
+                        class="flex items-center justify-center w-12 h-12 rounded-full border-4 border-surface bg-surface-container-high text-surface-tint font-bold shadow shrink-0 md:order-1 md:-translate-x-1/2 z-10 transition-colors duration-300 group-hover:bg-primary group-hover:text-on-primary group-hover:border-primary/20"
+                        aria-hidden="true">1</span>
+                    <div class="w-[calc(100%-3.5rem)] md:w-[calc(50%-3rem)] min-w-0 glass-card p-5 sm:p-6 ml-2 sm:ml-4 md:ml-0">
+                        <h3 class="font-h3 text-h3 text-primary mb-2">Domínio + Plano no Zoho</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-3">
+                            Primeiro, você precisa de um domínio (ex: <strong>suaempresa.com.br</strong>). Verifique a
+                            disponibilidade no
+                            <a href="https://registro.br/busca-dominio?fqdn=do" target="_blank"
+                                rel="noopener noreferrer" aria-label="Buscar domínio no Registro.br (abre em nova aba)"
+                                class="text-secondary font-semibold hover:underline">Registro.br</a>
+                            e registre no seu nome ou CNPJ — é o seu patrimônio digital.
+                            Recomendo o <strong>plano de 5 anos (R$ 184)</strong>: no longo prazo sai mais barato, e
+                            se um dia você não precisar mais do e-mail, o domínio ainda serve pra um site, portfólio
+                            ou qualquer outra coisa.
+                        </p>
+                        <div class="grid grid-cols-3 gap-1.5 sm:gap-2 mb-3 text-sm">
+                            <div
+                                class="bg-surface-container-low rounded-xl px-1 py-3 sm:p-3 text-center border border-outline-variant/20 flex flex-col justify-center">
+                                <p class="text-on-surface-variant text-[11px] sm:text-xs">1 ano</p>
+                                <p class="font-bold text-primary text-[13px] sm:text-base whitespace-nowrap">R$ 40</p>
+                            </div>
+                            <div
+                                class="bg-surface-container-low rounded-xl px-1 py-3 sm:p-3 text-center border border-outline-variant/20 flex flex-col justify-center">
+                                <p class="text-on-surface-variant text-[11px] sm:text-xs">2 anos</p>
+                                <p class="font-bold text-primary text-[13px] sm:text-base whitespace-nowrap">R$ 76</p>
+                            </div>
+                            <div
+                                class="bg-secondary/10 rounded-xl px-1 py-3 sm:p-3 text-center border border-secondary/30 ring-1 ring-secondary/20 flex flex-col justify-center">
+                                <p class="text-secondary font-bold text-[10px] uppercase leading-tight">Melhor</p>
+                                <p class="font-bold text-secondary text-[13px] sm:text-base whitespace-nowrap">R$ 184</p>
+                                <p class="text-secondary text-[10px]">5 anos</p>
+                            </div>
+                        </div>
+                        <p class="ressalva text-on-surface-variant/80 mb-3">
+                            <span class="material-symbols-outlined" aria-hidden="true">event_repeat</span>
+                            <span>Preços do Registro.br para <em>.com.br</em>. Domínio é aluguel, não compra: se
+                                deixar vencer, ele volta pro mercado e alguém pode registrar. Deixe a renovação
+                                automática ligada.</span>
+                        </p>
+                        <p class="font-body-md text-body-md text-on-surface-variant">
+                            Com o domínio em mãos, acesse o Zoho Mail e escolha o
+                            <a href="https://www.zoho.com/pt-br/mail/zohomail-pricing.html?src=mpd-menu"
+                                target="_blank" rel="noopener noreferrer"
+                                aria-label="Ver planos do Zoho Mail (abre em nova aba)"
+                                class="text-secondary font-semibold hover:underline">plano Mail
+                                Lite</a>
+                            (R$5/usuário/mês, faturado anualmente). Faça o cadastro no seu nome — a conta é sua.
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Step 2 -->
+                <article class="relative flex items-center justify-between md:justify-normal group"
+                    data-animate>
+                    <span
+                        class="flex items-center justify-center w-12 h-12 rounded-full border-4 border-surface bg-surface-container-high text-surface-tint font-bold shadow shrink-0 md:order-1 md:translate-x-1/2 z-10 transition-colors duration-300 group-hover:bg-primary group-hover:text-on-primary group-hover:border-primary/20"
+                        aria-hidden="true">2</span>
+                    <div class="w-[calc(100%-3.5rem)] md:w-[calc(50%-3rem)] min-w-0 glass-card p-5 sm:p-6 ml-2 sm:ml-4 md:ml-0">
+                        <h3 class="font-h3 text-h3 text-primary mb-2">Configuração do DNS</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant">
+                            Aqui é preciso apontar os registros DNS do seu domínio para os servidores do Zoho —
+                            principalmente os registros MX, que dizem para onde os e-mails devem ser entregues.
+                            Parece técnico, mas tem um passo a passo bem detalhado.
+                        </p>
+                        <p class="ressalva text-on-surface-variant/80 mt-3">
+                            <span class="material-symbols-outlined" aria-hidden="true">schedule</span>
+                            <span>Mudança de DNS <strong class="font-semibold">não vale na hora</strong>: leva de
+                                alguns minutos a 24h para propagar. Se o e-mail não funcionar logo de cara, espere
+                                antes de sair mexendo — mexer de novo no meio da propagação costuma piorar.</span>
+                        </p>
+                    </div>
+                </article>
+
+                <!-- Motion Card — ajuda técnica no DNS -->
+                <div class="relative pl-14 sm:pl-16 md:pl-24" data-animate>
+                    <aside class="rounded-3xl p-5 sm:p-8 flex flex-col md:flex-row items-start md:items-center gap-5 md:gap-6 text-on-primary relative overflow-hidden"
+                        style="background:#4648d4;" aria-label="Oferta de ajuda técnica">
+                        <div class="absolute -right-10 -top-10 w-48 h-48 rounded-full opacity-20 pointer-events-none"
+                            style="background:rgba(255,255,255,0.3);"></div>
+                        <div class="flex-1 min-w-0 relative z-10">
+                            <p class="font-h3 text-lg sm:text-h3 font-bold mb-2">Essa parte é mais técnica — posso te
+                                ajudar aqui :)
+                            </p>
+                            <p class="font-body-md text-body-md opacity-90 mb-3">
+                                Se travar na configuração do DNS, é só me chamar. Faço essa parte com você em poucos
+                                minutos pelo WhatsApp.
+                            </p>
+                            <p class="font-body-md text-body-md opacity-80">
+                                Prefere delegar tudo? Se você me passar o acesso ao Registro.br e ao Zoho, configuro
+                                direitinho pra você — contas, DNS, SPF, DKIM — tudo certinho e testado. :)
+                            </p>
+                        </div>
+                        <a href="https://wa.me/5512991400781" target="_blank" rel="noopener noreferrer"
+                            aria-label="Falar no WhatsApp sobre configuração de DNS (abre em nova aba)"
+                            class="relative z-10 shrink-0 w-full md:w-auto justify-center bg-white text-secondary px-6 sm:px-7 py-4 rounded-full font-label-sm text-label-sm uppercase tracking-wider hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all duration-300 shadow-lg flex items-center gap-2">
+                            <span class="material-symbols-outlined text-lg">chat</span>
+                            Falar no WhatsApp
+                        </a>
+                    </aside>
+                </div>
+
+                <!-- Step 3 -->
+                <article class="relative flex items-center justify-between md:justify-normal md:flex-row-reverse group"
+                    data-animate>
+                    <span
+                        class="flex items-center justify-center w-12 h-12 rounded-full border-4 border-surface bg-surface-container-high text-surface-tint font-bold shadow shrink-0 md:order-1 md:-translate-x-1/2 z-10 transition-colors duration-300 group-hover:bg-primary group-hover:text-on-primary group-hover:border-primary/20"
+                        aria-hidden="true">3</span>
+                    <div class="w-[calc(100%-3.5rem)] md:w-[calc(50%-3rem)] min-w-0 glass-card p-5 sm:p-6 ml-2 sm:ml-4 md:ml-0">
+                        <h3 class="font-h3 text-h3 text-primary mb-2">Verificação MX, SPF e DKIM</h3>
+                        <ul class="space-y-3 text-on-surface-variant font-body-md text-body-md">
+                            <li class="flex items-start gap-2 min-w-0">
+                                <span class="material-symbols-outlined text-secondary text-lg mt-0.5 shrink-0">check_circle</span>
+                                <span><strong>MX</strong> — diz para onde os e-mails devem ser entregues (os
+                                    servidores do Zoho)</span>
+                            </li>
+                            <li class="flex items-start gap-2 min-w-0">
+                                <span class="material-symbols-outlined text-secondary text-lg mt-0.5 shrink-0">check_circle</span>
+                                <span><strong>SPF</strong> — autoriza o Zoho a enviar e-mails em nome do seu
+                                    domínio</span>
+                            </li>
+                            <li class="flex items-start gap-2 min-w-0">
+                                <span class="material-symbols-outlined text-secondary text-lg mt-0.5 shrink-0">check_circle</span>
+                                <span><strong>DKIM</strong> — assina cada mensagem para garantir que não foi
+                                    adulterada no caminho</span>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+
+                <!-- Step 4 -->
+                <article class="relative flex items-center justify-between md:justify-normal group"
+                    data-animate>
+                    <span
+                        class="flex items-center justify-center w-12 h-12 rounded-full border-4 border-surface bg-surface-container-high text-surface-tint font-bold shadow shrink-0 md:order-1 md:translate-x-1/2 z-10 transition-colors duration-300 group-hover:bg-primary group-hover:text-on-primary group-hover:border-primary/20"
+                        aria-hidden="true">4</span>
+                    <div class="w-[calc(100%-3.5rem)] md:w-[calc(50%-3rem)] min-w-0 glass-card p-5 sm:p-6 ml-2 sm:ml-4 md:ml-0">
+                        <h3 class="font-h3 text-h3 text-primary mb-2">Pronto! Use no App e no Web</h3>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-3">
+                            Com tudo configurado, você tem duas opções: baixe o app do Zoho Mail no celular (iOS ou
+                            Android), ou acesse pelo navegador em
+                            <a href="https://mail.zoho.com" target="_blank" rel="noopener noreferrer"
+                                aria-label="Acessar o Zoho Mail pelo navegador (abre em nova aba)"
+                                class="text-secondary font-semibold hover:underline">mail.zoho.com</a>
+                            — funciona em qualquer computador sem instalar nada.
+                        </p>
+                        <p class="font-body-md text-body-md text-on-surface-variant mb-3">
+                            Ao contratar cada serviço, o Registro.br e o Zoho oferecem um guia de configuração —
+                            normalmente não é complicado. Os dois têm suporte oficial caso apareça algum bug pelo
+                            caminho (e às vezes aparece 😄). Se quiser, pode me chamar pra ajudar em qualquer etapa.
+                        </p>
+                        <div class="flex items-center gap-2 text-secondary font-semibold font-body-md text-body-md">
+                            <span class="material-symbols-outlined">celebration</span>
+                            Tá feito! Simples assim.
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Bônus -->
+        <section class="mb-section-gap" id="bonus" aria-labelledby="bonus-heading" data-animate>
+            <div
+                class="bg-primary text-on-primary rounded-3xl md:rounded-[32px] p-6 sm:p-10 md:p-16 shadow-2xl relative overflow-hidden group">
+                <div
+                    class="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-secondary/40 via-primary to-primary opacity-80">
+                </div>
+                <div
+                    class="absolute -right-20 -top-20 w-64 h-64 bg-secondary/30 rounded-full blur-3xl transition-transform duration-700 group-hover:scale-150">
+                </div>
+                <div class="relative z-10 flex flex-col md:flex-row items-center gap-8 md:gap-10">
+                    <div class="md:w-2/3 min-w-0">
+                        <div
+                            class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-sm font-semibold tracking-wide uppercase mb-6">
+                            <span class="text-xl">🎁</span> Bônus
+                        </div>
+                        <h2 id="bonus-heading" class="font-h2 text-h2 mb-4 font-bold">Bônus: Landing Page Profissional
+                        </h2>
+                        <p class="font-body-lg text-body-lg mb-4 text-on-primary/90">
+                            Esta página que você está navegando agora é um exemplo real do que dá pra construir. Usamos
+                            o <strong>GitHub Pages</strong> — uma ferramenta padrão da indústria pra hospedar sites
+                            estáticos de alta performance, com custo zero de manutenção.
+                        </p>
+                        <p class="font-body-md text-body-md text-on-primary/80 mb-4">
+                            Já que você vai ter um domínio próprio, essa mesma base pode virar uma presença digital
+                            sofisticada — um portfólio, uma página de apresentação do negócio ou uma página de conversão
+                            com links diretos pro seu WhatsApp e e-mail.
+                        </p>
+                        <div
+                            class="flex items-start gap-3 bg-white/5 p-4 rounded-2xl border border-white/10 backdrop-blur-md mb-8">
+                            <span class="material-symbols-outlined text-secondary-fixed mt-1">lightbulb</span>
+                            <p class="font-body-md text-sm text-on-primary/80">A ideia é estruturar sua base digital de
+                                uma vez: e-mail profissional <em>e</em> uma vitrine elegante — tudo com o mesmo domínio
+                                que você já vai ter.</p>
+                        </div>
+                        <a href="https://wa.me/5512991400781" target="_blank" rel="noopener noreferrer"
+                            aria-label="Falar no WhatsApp sobre a landing page (abre em nova aba)"
+                            class="flex sm:inline-flex w-full sm:w-auto justify-center items-center gap-2 bg-white text-secondary px-6 sm:px-7 py-4 rounded-full font-label-sm text-label-sm uppercase tracking-wider hover:bg-secondary-fixed hover:text-on-secondary-fixed transition-all duration-300 shadow-lg">
+                            <span class="material-symbols-outlined text-lg">chat</span>
+                            Quero minha landing page
+                        </a>
+                    </div>
+                    <div class="md:w-1/3 flex justify-center">
+                        <div
+                            class="w-40 h-40 rounded-full border border-white/20 flex items-center justify-center relative">
+                            <div
+                                class="absolute inset-2 border border-white/10 rounded-full animate-[spin_10s_linear_infinite]">
+                            </div>
+                            <span class="material-symbols-outlined text-5xl text-secondary-fixed">web</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Final -->
+        <section class="flex flex-col items-center justify-center text-center py-14 md:py-20 relative overflow-hidden"
+            data-animate>
+            <div class="absolute inset-0 flex items-center justify-center -z-10 opacity-30 pointer-events-none">
+                <div class="w-72 h-72 md:w-96 md:h-96 rounded-full orb-gradient blur-3xl"></div>
+            </div>
+            <h2 class="font-h1-desktop text-h2 md:text-h1-desktop text-primary mb-6 max-w-2xl font-bold">Pronto pra
+                começar?</h2>
+            <p class="font-body-lg text-base sm:text-body-lg text-on-surface-variant mb-10 max-w-xl">
+                Você pode seguir o guia e configurar tudo sozinho sem problema. E se precisar de uma mãozinha em
+                qualquer etapa, é só me chamar no WhatsApp — estou aqui pra ajudar!
+            </p>
+            <a href="#passos"
+                class="w-full sm:w-auto bg-primary text-on-primary px-8 sm:px-10 py-5 rounded-full font-label-sm text-label-sm uppercase tracking-wider hover:bg-secondary hover:text-on-secondary transition-all duration-300 shadow-xl hover:-translate-y-1 flex sm:inline-flex justify-center items-center gap-3">
+                Ver os 4 passos
+                <span class="material-symbols-outlined">arrow_downward</span>
+            </a>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full py-stack-lg border-t border-outline-variant/10 footer-glow transition-all duration-500">
+        <div class="max-w-container-max mx-auto px-5 md:px-[20px] py-10 md:py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-12 mb-10 md:mb-12">
+                <div class="space-y-4">
+                    <div class="font-h3 text-h3 text-primary font-bold">How to Email</div>
+                    <p class="text-sm text-on-surface-variant">Guia amigável para configurar e-mail profissional com
+                        domínio próprio usando o Zoho Mail.</p>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Navegação</h4>
+                    <ul class="space-y-2 text-sm text-on-surface-variant">
+                        <li><a href="#por-que-email" class="hover:text-primary transition-colors">Por que ter e-mail
+                                próprio?</a></li>
+                        <li><a href="#por-que-zoho" class="hover:text-primary transition-colors">Por que o Zoho
+                                Mail?</a></li>
+                        <li><a href="#passos" class="hover:text-primary transition-colors">Como configurar</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-4">
+                    <h4 class="font-label-sm text-label-sm text-primary uppercase tracking-wider">Links Úteis</h4>
+                    <ul class="space-y-2 text-sm text-on-surface-variant">
+                        <li><a href="https://www.zoho.com/pt-br/mail/zohomail-pricing.html?src=mpd-menu" target="_blank"
+                                rel="noopener noreferrer" class="hover:text-primary transition-colors">Planos do Zoho
+                                Mail</a></li>
+                        <li><a href="https://registro.br" target="_blank" rel="noopener noreferrer"
+                                class="hover:text-primary transition-colors">Registro.br</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div
+                class="pt-8 border-t border-outline-variant/10 flex flex-col md:flex-row justify-between items-center gap-4 text-center">
+                <nav aria-label="Links do rodapé"
+                    class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-on-surface-variant">
+                    <a href="privacy.html" class="hover:text-primary transition-colors">Política de Privacidade</a>
+                    <a href="terms.html" class="hover:text-primary transition-colors">Termos de Uso</a>
+                </nav>
+                <p class="text-xs text-on-surface-variant opacity-60">
+                    &copy; <span id="copyright-year"></span> How to Email. Todos os direitos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WebGL Shader no hero -->
+    <script>
+        (function () {
+            const canvas = document.getElementById('hero-shader');
+            if (!canvas) return;
+            function syncSize() {
+                const w = canvas.clientWidth || 800;
+                const h = canvas.clientHeight || 320;
+                if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+            }
+            if (typeof ResizeObserver !== 'undefined') new ResizeObserver(syncSize).observe(canvas);
+            syncSize();
+            const gl = canvas.getContext('webgl') || canvas.getContext('experimental-webgl');
+            if (!gl) { canvas.style.background = 'linear-gradient(135deg,#1A365D,#4648d4)'; return; }
+            const vs = `attribute vec2 a_position; varying vec2 v_uv;
+void main() { v_uv = a_position * 0.5 + 0.5; gl_Position = vec4(a_position,0.0,1.0); }`;
+            const fs = `precision highp float;
+uniform float u_time; uniform vec2 u_resolution;
+void main() {
+  vec2 uv = gl_FragCoord.xy / u_resolution.xy;
+  float ratio = u_resolution.x / u_resolution.y;
+  uv.x *= ratio;
+  vec2 center = vec2(0.5 * ratio, 0.5);
+  float d = length(uv - center);
+  float ring1 = smoothstep(0.4, 0.41, d + 0.05 * sin(uv.x * 10.0 + u_time));
+  float ring2 = smoothstep(0.3, 0.31, d + 0.08 * cos(uv.y * 8.0 - u_time * 0.7));
+  vec3 c1 = vec3(0.1,0.2,0.4);
+  vec3 c2 = vec3(0.3,0.5,0.9);
+  vec3 c3 = vec3(0.8,0.3,0.7);
+  vec3 col = mix(c1, c2, ring1);
+  col = mix(col, c3, 1.0 - ring2);
+  float noise = fract(sin(dot(uv, vec2(12.9898,78.233))) * 43758.5453);
+  col += noise * 0.02;
+  gl_FragColor = vec4(col * (1.0 - d * 0.5), 1.0);
+}`;
+            function cs(type, src) { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); return s; }
+            const prog = gl.createProgram();
+            gl.attachShader(prog, cs(gl.VERTEX_SHADER, vs));
+            gl.attachShader(prog, cs(gl.FRAGMENT_SHADER, fs));
+            gl.linkProgram(prog); gl.useProgram(prog);
+            const buf = gl.createBuffer();
+            gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+            gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, 1, 1]), gl.STATIC_DRAW);
+            const pos = gl.getAttribLocation(prog, 'a_position');
+            gl.enableVertexAttribArray(pos); gl.vertexAttribPointer(pos, 2, gl.FLOAT, false, 0, 0);
+            const uTime = gl.getUniformLocation(prog, 'u_time');
+            const uRes = gl.getUniformLocation(prog, 'u_resolution');
+            function render(t) {
+                if (typeof ResizeObserver === 'undefined') syncSize();
+                gl.viewport(0, 0, canvas.width, canvas.height);
+                if (uTime) gl.uniform1f(uTime, t * 0.001);
+                if (uRes) gl.uniform2f(uRes, canvas.width, canvas.height);
+                gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+                requestAnimationFrame(render);
+            }
+            render(0);
+        })();
+    </script>
+
+    <!-- IntersectionObserver + copyright + nav scroll + active section -->
+    <script>
+        document.getElementById('copyright-year').textContent = new Date().getFullYear();
+
+        // Fix 1: Nav scroll behavior — torna fundo sólido ao rolar
+        const nav = document.getElementById('main-nav');
+        window.addEventListener('scroll', () => {
+            const menuOpen = !document.getElementById('mobile-menu').classList.contains('hidden');
+            nav.classList.toggle('nav-scrolled', window.scrollY > 20 || menuOpen);
+        }, { passive: true });
+
+        // Fix 2: Active section indicator
+        const navLinks = document.querySelectorAll('.nav-link');
+        const sections = ['por-que-email', 'por-que-zoho', 'passos'].map(id => document.getElementById(id));
+        const sectionObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    navLinks.forEach(link => link.classList.remove('nav-link-active'));
+                    const active = document.querySelector(`.nav-link[data-section="${entry.target.id}"]`);
+                    if (active) active.classList.add('nav-link-active');
+                }
+            });
+        }, { rootMargin: '-30% 0px -60% 0px' });
+        sections.forEach(s => { if (s) sectionObserver.observe(s); });
+
+        // Menu mobile
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const menuIcon = document.getElementById('mobile-menu-icon');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (menuBtn && mobileMenu) {
+            // Com o menu aberto o nav precisa de fundo sólido, senão o conteúdo
+            // da página aparece atrás da barra do topo.
+            const syncNavBg = () => {
+                const open = !mobileMenu.classList.contains('hidden');
+                nav.classList.toggle('nav-scrolled', open || window.scrollY > 20);
+            };
+            const closeMenu = () => {
+                mobileMenu.classList.add('hidden');
+                menuBtn.setAttribute('aria-expanded', 'false');
+                menuIcon.textContent = 'menu';
+                syncNavBg();
+            };
+            menuBtn.addEventListener('click', () => {
+                const isOpen = !mobileMenu.classList.contains('hidden');
+                mobileMenu.classList.toggle('hidden');
+                menuBtn.setAttribute('aria-expanded', String(!isOpen));
+                menuIcon.textContent = isOpen ? 'menu' : 'close';
+                syncNavBg();
+            });
+            mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
+            document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
+            // Voltou pro desktop com o menu aberto? fecha.
+            window.matchMedia('(min-width: 768px)').addEventListener('change', e => { if (e.matches) closeMenu(); });
+        }
+
+        // Fix 5: Table scroll hint — vale para TODAS as tabelas roláveis
+        document.querySelectorAll('.table-scroll-wrap').forEach(wrap => {
+            const sync = () => {
+                const atEnd = wrap.scrollLeft + wrap.clientWidth >= wrap.scrollWidth - 4;
+                // sem overflow horizontal não faz sentido mostrar a sombra
+                wrap.classList.toggle('scrolled-end', atEnd || wrap.scrollWidth <= wrap.clientWidth + 4);
+            };
+            wrap.addEventListener('scroll', sync, { passive: true });
+            window.addEventListener('resize', sync, { passive: true });
+            // O sync no load roda antes das fontes assentarem e a largura da
+            // tabela ainda muda depois — daí o ResizeObserver e o fonts.ready.
+            if (typeof ResizeObserver !== 'undefined') new ResizeObserver(sync).observe(wrap);
+            if (document.fonts && document.fonts.ready) document.fonts.ready.then(sync);
+            sync();
+        });
+
+        // Animate on scroll
+        if (typeof IntersectionObserver === 'undefined') {
+            document.querySelectorAll('[data-animate]').forEach(el => el.classList.add('is-visible'));
+        } else {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('[data-animate]').forEach(el => observer.observe(el));
+        }
+    </script>
+</body>
+
+</html>
